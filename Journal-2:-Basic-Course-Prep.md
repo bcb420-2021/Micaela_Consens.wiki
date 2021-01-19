@@ -4,5 +4,5 @@
 * <tt> typewriter </tt>
 * ~~strike out~~
 * <u> underline text </u>
-* 
-* 
+* this is a <sup> superscript <sup>
+* this is a <sub> subscript <sub>
