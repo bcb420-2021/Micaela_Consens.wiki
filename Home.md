@@ -1,5 +1,8 @@
-Welcome to the Micaela Consens wiki!
+# Micaela Consens' Wiki
 
-A place to put all my journal entries.
+### Micaela Consens, 4th year Bioinformatics Specialist/Computer Science Major/Biology Minor, micaela.consens@mail.utoronto.ca
+
+## Journal Entries
 
 [Journal 1: Setting Up](https://github.com/bcb420-2021/Micaela_Consens/wiki/Journal-1:-Setting-Up)
+[Journal 2: Basic Course Prep](https://github.com/bcb420-2021/Micaela_Consens/wiki/Journal-2:-Basic-Course-Prep)
