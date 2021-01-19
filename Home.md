@@ -11,4 +11,3 @@ micaela.consens@mail.utoronto.ca
 
 ## Insights
 
-{{CC-BY}} {{CC-BY}}
