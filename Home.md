@@ -1,7 +1,7 @@
 # Micaela Consens' Wiki
 
 Micaela Consens\
-4th year Bioinformatics Specialist/Computer Science Major/Biology Minor\
+4th year student pursuing a Bioinformatics Specialist & Computer Science Major & Biology Minor\
 micaela.consens@mail.utoronto.ca
 
 ## Journal Entries
