@@ -26,3 +26,14 @@ https://stackoverflow.com/questions/4605206/drop-data-frame-columns-by-name
 2. PavlidisLab. (2019, July 11). PavlidisLab/markerGeneProfile. Retrieved September 20,
 2020,https://github.com/PavlidisLab/markerGeneProfile
 3. X, C. (2020) Fictional Classmates Journal Entry. Toronto
+
+### Relevant Resources
+[Biostars](https://www.biostars.org/) : general bioinformatics, computational-, and systems biology questions 
+[Reddit](https://www.reddit.com/r/bioinformatics/) : the bioinformatics “subreddit” 
+[R-help](https://stat.ethz.ch/mailman/listinfo/r-help) : R programming language
+[Stack Overflow](https://stackoverflow.com/questions/tagged/r) : R-related questions
+[Bioconductor Support](https://www.bioconductor.org/help/support/) : for all questions about the BioConductor Project
+[Cross-Validated](https://stats.stackexchange.com/) : statistics related questions on Stack-exchange
+
+## Sources
+[Course Prep Link](https://bcb420-2021.github.io/General_course_prep/index.html#attributions)
