@@ -10,6 +10,7 @@ micaela.consens@mail.utoronto.ca
 [Journal 2: Basic Course Prep](https://github.com/bcb420-2021/Micaela_Consens/wiki/Journal-2:-Basic-Course-Prep)
 
 ## Insights
+[Insights](https://github.com/bcb420-2021/Micaela_Consens/wiki/Insights)
 
 
 [[Category:BCB420_2021]]
