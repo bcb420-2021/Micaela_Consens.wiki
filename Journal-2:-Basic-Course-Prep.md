@@ -29,10 +29,15 @@ https://stackoverflow.com/questions/4605206/drop-data-frame-columns-by-name
 
 ### Relevant Resources
 [Biostars](https://www.biostars.org/) : general bioinformatics, computational-, and systems biology questions 
-[Reddit](https://www.reddit.com/r/bioinformatics/) : the bioinformatics “subreddit” 
+
+[Reddit](https://www.reddit.com/r/bioinformatics/) : the bioinformatics “subreddit”
+ 
 [R-help](https://stat.ethz.ch/mailman/listinfo/r-help) : R programming language
+
 [Stack Overflow](https://stackoverflow.com/questions/tagged/r) : R-related questions
+
 [Bioconductor Support](https://www.bioconductor.org/help/support/) : for all questions about the BioConductor Project
+
 [Cross-Validated](https://stats.stackexchange.com/) : statistics related questions on Stack-exchange
 
 ## Sources
