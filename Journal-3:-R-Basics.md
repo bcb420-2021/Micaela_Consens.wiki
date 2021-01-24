@@ -70,4 +70,4 @@
 * is.vector - is the object of type vector
 
 ### References
-Steipe, B., & Isserlin, R. (2020, December 30). BCB420 - Computational System Biology. Retrieved January 22, 2021, from BCB420 - Computational System Biology
+Steipe, B., & Isserlin, R. (2020, December 30). BCB420 - Computational System Biology R - Basics. Retrieved January 22, 2021, from https://bcb420-2021.github.io/R_basics/
