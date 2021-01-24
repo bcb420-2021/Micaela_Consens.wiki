@@ -41,7 +41,7 @@
 4. limits: is it the stuff in [ ] ? here Mbp1[protein name] AND "Saccharomyces cerevisiae"[organism] 
 
 
-###References
+### References
 Entrez Help [Internet]. Bethesda (MD): National Center for Biotechnology Information (US); 2005-. Entrez Help. 2006 Jan 20 [Updated 2016 May 31]. Available from: https://www.ncbi.nlm.nih.gov/books/NBK3837/
 
 Steipe, B., & Isserlin, R. (2021, January 8). BCB420 - Computational System Biology Bioinfo - Basics. Retrieved January 24, 2021, from https://bcb420-2021.github.io/Bioinfo_Basics/index.html
