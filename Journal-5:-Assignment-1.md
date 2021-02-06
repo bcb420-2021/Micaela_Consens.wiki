@@ -1,2 +1,19 @@
 # February 6, 2021
-## Select an Expression Data Set
+## Assignment #1 - Data set selection and initial Processing.
+### Select an Expression Data Set
+Had a problem with this line:
+
+```if(!file.exists('GEOmetadb.sqlite')) getSQLiteFile()```
+
+Needed to directly write:
+
+```getSQLiteFile()```
+
+Then I was able to connect to the database.
+
+After an hour I found two datasets that interest me. However, they both have caveats. 
+
+The problem with the first dataset I found, which is a human bulk-tissue RNAseq dataset, is that I don't see a clear partition of cases vs. controls (or in the case of this study "never"/"past"/"current" sufferers of PTSD). The GEO number is GSE97356, https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi. The design says " 324 human samples; 201 never, 82 current, 41 past with PTSD. Gene expression profiling by high throughput sequencing". So I'm not sure if I should interpret that as Case_1 - Case_200 as never, Case_201- Case_283 as current and Case_284 - Case_324 as past? Asking Prof Isserlin.
+
+In regards to the second dataset I found, it's a single cell RNAseq dataset, and we were discouraged from using these because the processing would be a lot for our home computers. However, I've worked a lot with bulk-tissue RNAseq and am interested in single-cell transcriptomic analysis. The GEO number is GSE16287 and it's found here: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162873. I think in this study they took ES from AD cases and controls and differentiated them into neurons and sequenced them. This looks super interesting, and as I'm currently writing a paper looking at cell type proportion changes in bulk-tissue RNAseq in AD patients this would be a really cool way to explore the research from a different medium. Going to ask Prof Isserlin if I can do a single-cell analysis.
+
