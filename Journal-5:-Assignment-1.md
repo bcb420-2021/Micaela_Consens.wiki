@@ -14,6 +14,7 @@ Then I was able to connect to the database.
 After an hour I found two datasets that interest me. However, they both have caveats. 
 
 The problem with the first dataset I found, which is a human bulk-tissue RNAseq dataset, is that I don't see a clear partition of cases vs. controls (or in the case of this study "never"/"past"/"current" sufferers of PTSD). The GEO number is GSE97356, https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97356. The design says " 324 human samples; 201 never, 82 current, 41 past with PTSD. Gene expression profiling by high throughput sequencing". So I'm not sure if I should interpret that as Case_1 - Case_200 as never, Case_201- Case_283 as current and Case_284 - Case_324 as past? Asking Prof Isserlin.
+
 UPDATE:  Figured out that if you click on the samples from each of the cases it will let you know in the characteristics of the sample whether the sample is from past/current/never PTSD for the first dataset. This is an extremely inefficient way to parse the data...
 
 
