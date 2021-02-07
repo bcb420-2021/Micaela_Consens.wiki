@@ -10,6 +10,7 @@ Needed to directly write:
 ```getSQLiteFile()```
 
 Then I was able to connect to the database.
+UPDATE: Second time I ran the code the first line worked alone.
 
 After an hour I found two datasets that interest me. However, they both have caveats. 
 
