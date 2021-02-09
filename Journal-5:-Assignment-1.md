@@ -31,6 +31,14 @@ But when I download the supplementary file: using
 .... but then sfiles is just one row by 7 columns.
 
 
+UPDATE: try
+
+``` b2 = read.delim(fnames[1],header=TRUE)```
+```fnames = rownames(sfiles)```
+```b2 = read.delim(fnames[1],header=TRUE,sep = ",")```
+
+
+
 Even though if I use the link I can download the file easily.
 
 ### Potential Dataset 2
