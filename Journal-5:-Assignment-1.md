@@ -28,18 +28,18 @@ But when I download the supplementary file: using
 
 ```trying URL 'https://ftp.ncbi.nlm.nih.gov/geo/series/GSE97nnn/GSE97356/suppl//GSE97356_RawCounts.csv.gz?tool=geoquery' Content type 'application/x-gzip' length 8817113 bytes (8.4 MB) downloaded 8.4 MB```
 
-.... but then sfiles is just one row by 7 columns.
+.... but then sfiles is just one row by 7 columns. 
+Even though if I use the link I can download the file easily.
 
 
-UPDATE: try
+
+UPDATE: try:
 
 ``` b2 = read.delim(fnames[1],header=TRUE)```
 ```fnames = rownames(sfiles)```
 ```b2 = read.delim(fnames[1],header=TRUE,sep = ",")```
 
 
-
-Even though if I use the link I can download the file easily.
 
 ### Potential Dataset 2
 
