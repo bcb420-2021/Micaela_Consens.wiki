@@ -45,3 +45,7 @@ Even though if I use the link I can download the file easily.
 
 In regards to the second dataset I found, it's a single cell RNAseq dataset, and we were discouraged from using these because the processing would be a lot for our home computers. However, I've worked a lot with bulk-tissue RNAseq and am interested in single-cell transcriptomic analysis. The GEO number is GSE16287 and it's found here: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162873. I think in this study they took ES from AD cases and controls and differentiated them into neurons and sequenced them. This looks super interesting, and as I'm currently writing a paper looking at cell type proportion changes in bulk-tissue RNAseq in AD patients this would be a really cool way to explore the research from a different medium. Going to ask Prof Isserlin if I can do a single-cell analysis.
 
+### Final Dataset Selection 
+
+I ended up choosing GSE97356, https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97356.
+I had to parse the metainfo specifications for past/never/current PTSD diagnosis from the gse object ( using ```gse <- getGEO("GSE97356",GSEMatrix=FALSE)``` but it wasn't too complicated.
