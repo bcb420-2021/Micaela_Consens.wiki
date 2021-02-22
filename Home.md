@@ -15,5 +15,8 @@ micaela.consens@mail.utoronto.ca
 ## Insights
 [Insights](https://github.com/bcb420-2021/Micaela_Consens/wiki/Insights)
 
+## Assignments
+[A1](https://github.com/bcb420-2021/Micaela_Consens/blob/main/A1.html)
+
 
 [[Category:BCB420_2021]]
