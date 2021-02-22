@@ -49,3 +49,7 @@ In regards to the second dataset I found, it's a single cell RNAseq dataset, and
 
 I ended up choosing GSE97356, https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97356.
 I had to parse the metainfo specifications for past/never/current PTSD diagnosis from the gse object ( using ```gse <- getGEO("GSE97356",GSEMatrix=FALSE)``` but it wasn't too complicated.
+
+### Work On It
+
+The biggest struggle I had was understanding what to do with the duplicated genes. I took the approach I thought was best but ultimately do not yet fully understand the downstream repercussions of the decision to keep the duplicated gene names and remove the genes with ensembl ids that didn't map to HUGO symbols. 
