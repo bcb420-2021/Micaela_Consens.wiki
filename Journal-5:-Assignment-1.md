@@ -53,3 +53,6 @@ I had to parse the metainfo specifications for past/never/current PTSD diagnosis
 ### Work On It
 
 The biggest struggle I had was understanding what to do with the duplicated genes. I took the approach I thought was best but ultimately do not yet fully understand the downstream repercussions of the decision to keep the duplicated gene names and remove the genes with ensembl ids that didn't map to HUGO symbols. 
+
+### Link to A1
+https://github.com/bcb420-2021/Micaela_Consens/blob/main/A1.html
