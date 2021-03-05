@@ -26,8 +26,10 @@ https://www.genome.jp/kegg/
 
 * How is the data formatted and released? Does it exist in some sort of standard file format?
 
-The annotation data is stored as a collection of HTML tables (BRITE tables which are hierarchical tables) (Kanehisa Laboratories, 2019). They have graphical map data for the pathways made with KegSketch, which is a KGML+ file. Everything is stored in a KEGG object which can be various types: https://www.genome.jp/kegg/kegg3.html
+The main datatypes are KEGG pathway maps, BRITE functional hierarchies and KEGG modules.
 
+** For the KEGG pathway maps they have graphical map data made with KegSketch, which is a KGML+ file. 
+** For the KEGG modules they have BRITE hierarchy files, called htext (hierarchical text) files
 
 * What identifiers are associated with these annotations?
 
