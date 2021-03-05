@@ -1,4 +1,9 @@
 # February 6, 2021
+
+Time predicted: 7 hours
+
+Time taken: 15 hours
+
 ## Assignment #1 - Data set selection and initial Processing.
 ### Select an Expression Data Set
 Had a problem with this line:
