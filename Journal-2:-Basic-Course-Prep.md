@@ -1,4 +1,9 @@
 # January 19, 2021
+
+Time predicted: 3 hours
+
+Time taken: 2.5 hours
+
 ## Basic Course Prep
 ### Wiki Editing
 * <tt> typewriter </tt>
