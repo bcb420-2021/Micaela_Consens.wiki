@@ -1,4 +1,9 @@
 # January 13, 2021
+
+Time predicted: 15min
+
+Time taken: 35min
+
 ## Setting Up Docker
 * Downloaded Docker from Quercus link successfully
 * Had to log out and log back in to run Docker
