@@ -1,4 +1,8 @@
 # January 22, 2021
+
+Time predicted: 1 hour
+Time taken: 1 hour
+
 ## R Basics
 ### Basics of R Syntax
 *  & (means AND)
