@@ -1,6 +1,7 @@
 # January 24, 2021
 
 Time predicted: 1.5 hours 
+
 Time taken: 1.75 hours
 
 ## Bioinformatics Basics
