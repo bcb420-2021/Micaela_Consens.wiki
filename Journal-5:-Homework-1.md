@@ -28,8 +28,9 @@ https://www.genome.jp/kegg/
 
 The main datatypes are KEGG pathway maps, BRITE functional hierarchies and KEGG modules.
 
-** For the KEGG pathway maps they have graphical map data made with KegSketch, which is a KGML+ file. 
-** For the KEGG modules they have BRITE hierarchy files, called htext (hierarchical text) files
+--> For the KEGG pathway maps they have graphical map data made with KegSketch, which is a KGML+ file. 
+
+--> For the KEGG modules they have BRITE hierarchy files, called htext (hierarchical text) files
 
 * What identifiers are associated with these annotations?
 
