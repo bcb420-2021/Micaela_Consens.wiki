@@ -1,4 +1,8 @@
 # January 24, 2021
+
+Time predicted: 1.5 hours 
+Time taken: 1.75 hours
+
 ## Bioinformatics Basics
 ### Abstractions for Bioinformatics
 *  transcription factors are involved in many processes (they can positively or negatively regulate many genes and other transcription factors which eventually influences protein expression
