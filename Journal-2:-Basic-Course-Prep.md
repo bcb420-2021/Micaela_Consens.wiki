@@ -1,8 +1,8 @@
 # January 19, 2021
 
-Time predicted: 3 hours
+Time predicted: 45min
 
-Time taken: 2.5 hours
+Time taken: 30min
 
 ## Basic Course Prep
 ### Wiki Editing
