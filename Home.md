@@ -11,7 +11,7 @@ micaela.consens@mail.utoronto.ca
 [Journal 3: R Basics](https://github.com/bcb420-2021/Micaela_Consens/wiki/Journal-3:-R-Basics) \
 [Journal 4: Bioinformatics Basics](https://github.com/bcb420-2021/Micaela_Consens/wiki/Journal-4:-Bioinformatics-Basics) \
 [Journal 5: Assignment 1](https://github.com/bcb420-2021/Micaela_Consens/wiki/Journal-5:-Assignment-1) \
-[Journal 6: Homework Assignment 1](https://github.com/bcb420-2021/Micaela_Consens/wiki/Journal-5:-Homework-1) 
+[Journal 6: Homework Assignment 1](https://github.com/bcb420-2021/Micaela_Consens/wiki/Journal-6:-Homework-1) \
 [Journal 7: Homework Assignment 2](https://github.com/bcb420-2021/Micaela_Consens/wiki/Journal-7:-Homework-2) 
 
 ## Insights
