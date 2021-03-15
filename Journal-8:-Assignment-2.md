@@ -1,8 +1,8 @@
 # February 6, 2021
 
-Time predicted: 7 hours
+Time predicted: 10 hours
 
-Time taken: 15 hours
+Time taken: 11 hours
 
 ## Assignment #1 - Data set selection and initial Processing.
 ### Differential Gene Expression
