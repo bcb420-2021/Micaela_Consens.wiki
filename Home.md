@@ -20,7 +20,7 @@ micaela.consens@mail.utoronto.ca
 
 ## Assignments
 [A1](https://github.com/bcb420-2021/Micaela_Consens/blob/main/A1.html)
-[A2](https://github.com/bcb420-2021/Micaela_Consens/blob/main/A2.html)
+[A2](https://github.com/bcb420-2021/Micaela_Consens/blob/main/A2Micaela.html)
 
 
 [[Category:BCB420_2021]]
