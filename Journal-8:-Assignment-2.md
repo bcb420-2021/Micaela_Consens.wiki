@@ -25,4 +25,4 @@ Switching to the EdgeR analysis after reading the "Gene expression associated wi
 This honestly went so smoothly compared to the differential gene analysis, thank god. I had some minor questions about what pathway terms meant what, but this was solvable with a simple google search and reading some papers. It was not as mind boggling as debugging R.
 
 ### Link to A2
-https://github.com/bcb420-2021/Micaela_Consens/blob/main/A2.html
+https://github.com/bcb420-2021/Micaela_Consens/blob/main/A2Micaela.html
