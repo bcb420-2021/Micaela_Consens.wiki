@@ -14,6 +14,7 @@ micaela.consens@mail.utoronto.ca
 [Journal 6: Homework Assignment 1](https://github.com/bcb420-2021/Micaela_Consens/wiki/Journal-5:-Homework-1) \
 [Journal 7: Homework Assignment 2](https://github.com/bcb420-2021/Micaela_Consens/wiki/Journal-7:-Homework-2) \
 [Journal 8: Assignment 2](https://github.com/bcb420-2021/Micaela_Consens/wiki/Journal-8:-Assignment-2) 
+[Journal 9: Homework 3](https://github.com/bcb420-2021/Micaela_Consens/wiki/Journal-9:-Homework-3) 
 
 ## Insights
 [Insights](https://github.com/bcb420-2021/Micaela_Consens/wiki/Insights)
