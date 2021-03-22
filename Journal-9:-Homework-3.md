@@ -2,7 +2,7 @@
 
 Time predicted: 1 hour.
 
-Time taken: --- hours.
+Time taken: 1.5 hours (trying to figure out why GenePattern (Reich et al., 2006) kept erroring.
 
 ## Homework Assignment 3
 Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer subtypes(mesenchymal genes have positive scores, immunoreactive have negative scores). perform a GSEA preranked analysis using the following parameters:
@@ -27,5 +27,26 @@ Answering the following:
 * What is the top gene associated with this geneset.
 
 
+This analysis was run on GenePattern (Reich et al., 2006). It was quite complicated to get it to work and I had several errors.
+
+
+*Mesenchymal*
+  * Top gene set returned: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+  * P-value:  0.0
+  * ES: 0.86	
+  * NES: 2.55
+  * FDR: 0.0
+  * Number of genes in leading edge: 145
+  * Top gene associated: FBN1: fibrillin 1
+
+*Immunoreactive*
+  * Top gene set returned: HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE
+  * P-value: 0.0
+  * ES: -0.86		
+  * NES:-2.85
+  * FDR: 0.0
+  * Number of genes in leading edge: 79
+  * Top gene associated: PROCR: Protein receptor C
+
 ## References
-1.  
+1.  Reich M, Liefeld T, Gould J, Lerner J, Tamayo P, Mesirov JP (2006) GenePattern 2.0 Nature Genetics 38 no. 5 (2006): pp500-501 doi:10.1038/ng0506-500.
