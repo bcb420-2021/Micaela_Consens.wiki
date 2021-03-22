@@ -2,7 +2,7 @@
 
 Time predicted: 1 hour.
 
-Time taken: 1.5 hours (trying to figure out why GenePattern (Reich et al., 2006) kept erroring.
+Time taken: 1.5 hours (trying to figure out why GenePattern (Reich et al., 2006) kept erroring.)
 
 ## Homework Assignment 3
 Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer subtypes(mesenchymal genes have positive scores, immunoreactive have negative scores). perform a GSEA preranked analysis using the following parameters:
