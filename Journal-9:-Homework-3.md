@@ -27,8 +27,7 @@ Answering the following:
 * What is the top gene associated with this geneset.
 
 
-This analysis was run on GenePattern (Reich et al., 2006). It was quite complicated to get it to work and I had several errors.
-
+This analysis was run on GenePattern (Reich et al., 2006). It was quite complicated to get it to work and I had several errors (I had to set "Collapse/Remap to gene symbols" to "No Collapse" because  by default it is set to collapse, a parameter that is an artifact of microarray data)
 
 *Mesenchymal*
   * Top gene set returned: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
