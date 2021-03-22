@@ -32,9 +32,9 @@ This analysis was run on GenePattern (Reich et al., 2006). It was quite complica
 
 *Mesenchymal*
   * Top gene set returned: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
-  * P-value:  0.0
+  * P-value:  0.0 
   * ES: 0.86	
-  * NES: 2.55
+  * NES: 2.54
   * FDR: 0.0
   * Number of genes in leading edge: 145
   * Top gene associated: FBN1: fibrillin 1
@@ -43,7 +43,7 @@ This analysis was run on GenePattern (Reich et al., 2006). It was quite complica
   * Top gene set returned: HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE
   * P-value: 0.0
   * ES: -0.86		
-  * NES:-2.85
+  * NES:-2.96
   * FDR: 0.0
   * Number of genes in leading edge: 79
   * Top gene associated: PROCR: Protein receptor C
