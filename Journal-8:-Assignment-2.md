@@ -4,7 +4,7 @@ Time predicted: 10 hours
 
 Time taken: 11 hours
 
-## Assignment #1 - Data set selection and initial Processing.
+## Assignment #2
 ### Differential Gene Expression
 The main issue I had while trying to run this part of the analysis was how long it took to generate my heatmap. I guess 324 subjects is a lot but it truly took a concerning amount of time and was really annoying to have to rerun after I made any changes. It also later made it really a time-consuming endeavour to knit my HTML. 
 
