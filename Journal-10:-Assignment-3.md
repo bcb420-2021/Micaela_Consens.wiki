@@ -4,6 +4,8 @@ Time predicted: 15 hours
 
 Time taken: 14 hours
 
+## Assignment #3
+
 ### Non-thresholded Gene set Enrichment Analysis
 After completing the homework 3 running a GSEA was straight forward. This part of the assignment ran smoothly and was easy to interpret.
 
