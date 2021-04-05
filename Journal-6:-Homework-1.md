@@ -43,3 +43,7 @@ KEGG identifier (kid) are unique identifiers for each KEGG object (whether that 
 2. Minoru Kanehisa, Susumu Goto, KEGG: Kyoto Encyclopedia of Genes and Genomes, Nucleic Acids Research, Volume 28, Issue 1, 1 January 2000, Pages 27–30, https://doi.org/10.1093/nar/28.1.27
 
 3. Minoru Kanehisa, Susumu Goto, Shuichi Kawashima, Yasushi Okuno, Masahiro Hattori, The KEGG resource for deciphering the genome, Nucleic Acids Research, Volume 32, Issue suppl_1, 1 January 2004, Pages D277–D280, https://doi.org/10.1093/nar/gkh063
+
+
+
+(remade page because named it journal 5 originally when it was journal 6)
